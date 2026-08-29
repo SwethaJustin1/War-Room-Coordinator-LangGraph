@@ -1,0 +1,7 @@
+langgraph
+langchain
+langchain-core
+# Add whichever provider you set via the MODEL env var, e.g.:
+# langchain-google-genai
+# langchain-anthropic
+# langchain-openai
